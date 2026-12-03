@@ -1,0 +1,8 @@
+# Documentação interna e regras (não publicar no repositório público)
+AGENTS.md
+CLAUDE.md
+README.md
+visual-identity.md
+docs/
+.DS_Store
+Thumbs.db

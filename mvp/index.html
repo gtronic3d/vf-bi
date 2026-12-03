@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>VF BI - Gestão e BI de Obras | VF</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-product">
+          <span class="brand-product-title">VF BI</span>
+          <span class="brand-product-sub">VF · construção e engenharia</span>
+        </div>
+      </div>
+
+      <nav class="view-switcher" aria-label="Modo de visualização">
+        <button type="button" class="view-btn active" data-view="owner">Proprietário / Gerente</button>
+        <button type="button" class="view-btn" data-view="specialist">Especialista</button>
+        <button type="button" class="view-btn" data-view="client">Cliente da Obra</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <form id="modalForm" class="form-grid"></form>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
